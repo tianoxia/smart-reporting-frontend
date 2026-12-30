@@ -1,2 +1,5 @@
 /src/settings.php
 /logs/
+.env
+/vendor/
+/node_modules/

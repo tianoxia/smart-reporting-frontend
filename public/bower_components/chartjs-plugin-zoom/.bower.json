@@ -1,0 +1,18 @@
+{
+  "name": "chartjs-plugin-zoom",
+  "description": "Plugin that enables zoom and pan functionality in Chart.js charts.",
+  "license": "MIT",
+  "version": "0.7.7",
+  "main": "./dist/chartjs-plugin-zoom.js",
+  "homepage": "https://github.com/chartjs/chartjs-plugin-zoom",
+  "_release": "0.7.7",
+  "_resolution": {
+    "type": "version",
+    "tag": "v0.7.7",
+    "commit": "3733e6c417c7797b52ff3f27fa2e0127b2704059"
+  },
+  "_source": "https://github.com/chartjs/chartjs-plugin-zoom.git",
+  "_target": "0.7.7",
+  "_originalSource": "chartjs-plugin-zoom",
+  "_direct": true
+}

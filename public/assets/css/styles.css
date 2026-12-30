@@ -1,0 +1,372 @@
+#header {
+  padding: 0 0;
+  /*position: fixed;*/
+  left: 0;
+  top: 0;
+  right: 0;
+  transition: all 0.5s;
+  z-index: 997;
+}
+
+#header.header-scrolled {
+  background: rgba(0, 0, 0, 0.9);
+  padding: 20px 0;
+  height: 72px;
+  transition: all 0.5s;
+}
+#header-row {
+	margin-top: 0px;
+	background-image: url(../assets/logo/cherryliquor-logo.png);
+	background-repeat: no-repeat;
+}
+
+.content-container {
+	margin-top:10px;
+}
+
+.panel {
+	box-shadow: none;
+}
+
+.btn-group {
+	width: 100%;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+.form-group .btn-group {
+	float: left;
+	position: relative;
+	text-align: center;
+	width: 100%;
+}
+
+.transparent {
+	opacity: 0.2;
+}
+
+.chartWrapper {
+    position: relative;
+}
+
+.chartWrapper > canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events:none;
+}
+
+.chartAreaWrapper {
+    height:70vh !important; 
+	width:70vw !important;
+}
+.dailyReportChartWrapper {
+	display: none;
+	height:70vh !important; 
+	width:70vw !important;
+}
+@media(max-width: 480px) {
+	.chart-container {
+		position: relative !important;
+		height:40vh !important; 
+		width:80vw !important;
+	}
+}
+
+@media screen and (min-device-width: 768px){
+    .chart-container {
+		position: relative !important;
+		height:70vh !important; 
+		width:65vw !important;
+	}
+}
+
+@media(max-width: 767px) {
+	#btn-login {
+		width: 100% !important;
+	}
+	.mainbox { 
+	margin: -15px;
+	padding: -10px;
+	}
+	.stockpanel, .invoicespanel, .instantstockpanel, .allexpensespanel {
+	margin: -20px 10px 5px !important;
+	}
+	.chkcat {
+	margin-left: 20px !important;
+	}
+	table {
+		font-size: 12px !important;
+	}	
+	.tool-tip {
+		margin-top: 10px !important;
+		display: inline-block !important;
+		width: 100% !important;
+	}
+	#GetLiveReport {
+		padding-top: 10px !important;
+		margin-top: 10px !important;
+		width: 100% !important;
+	}
+	
+	#GetOldReport, #GenerateReport, #GetReport, #GetSummary {
+		width: 100% !important;
+	}
+	
+	#release, #SearchInvoice, #SearchExpense {
+		width: 100% !important;
+	}
+	
+	#AddInvoice {
+		margin-top: 10px !important;
+		width: 100% !important;
+	}
+	
+	.homepagetitle {
+		display: block !important;
+		text-align: center !important;
+	  	font-size: 1.3em !important;
+	  	font-weight: bold !important;
+		text-decoration: underline !important;
+	}
+	.chartAreaWrapper, .dailyReportChartWrapper {
+	    height:70vh !important; 
+		width:85vw !important;
+	    overflow-x: scroll;
+	}
+}
+
+.panel .panel-warning {
+	border: none;	
+}
+
+label.btn span {
+	font-size: 1.5em;
+}
+
+div.hidden-xs {
+	display: inline !important;
+}
+
+div.hidden-sm {
+	display: inline !important;
+}
+
+div.saleslist ul {
+	margin-left: -20px;
+}
+
+.btn-login {
+	width: 40%;
+}
+
+div.table {
+	width: 100%;
+	margin-top:20px;
+}
+
+.col-lg-4, .col-lg-8, .col-lg-3, .col-lg-9, .col-lg-10, .col-lg-2, .col-md-3, .col-md-9, .col-md-4, .col-md-8, .col-md-10, .col-md-2 {
+    padding-right: 0px;
+    padding-left: 0px;
+}
+
+.categorylabel {
+	padding-left: 15px;
+}
+
+.categorylist {
+	padding-left: 0px;
+}
+
+.categorylist .chkcat {
+	margin-left: -15px;
+}
+
+.invoicespanel, .revenuepanel, .reportpanel, .expensepanel, .stockpanel, .instantstockpanel, .allexpensespanel {
+	margin: -20px 0 5px 0 !important;
+	padding:0 !important;
+	display:none;
+}
+
+.reportpanel #tblReport tbody td {
+	text-align: left !important;
+}
+
+.page-footer {
+	padding-top: 0px;
+}
+th {
+	/*background: #f4f4f4;*/
+	cursor: pointer;
+}
+
+th:hover,
+th.sorted {
+	background: #6da04a;
+}
+
+th.no-sort,
+th.no-sort:hover {
+	background: #f4f4f4;
+	cursor: not-allowed;
+}
+
+th.sorted.ascending:after {
+	content: "  \2191";
+}
+
+th.sorted.descending:after {
+	content: " \2193";
+}
+.homepagetitle {
+	display: block;
+	text-align: center;
+  	font-size: 1.7em;
+  	font-weight: bold;
+	text-decoration: underline;	
+}
+.add-on .input-group-btn > .btn {
+  border-left-width:0;
+  left:-2px;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+}
+/* stop the glowing blue shadow */
+.add-on .form-control:focus {
+ box-shadow:none;
+ -webkit-box-shadow:none; 
+ border-color:#cccccc;
+}
+.add-on {
+ margin-top: 10px;
+}
+[data-toggle="collapse"]:after {
+  display: inline-block;
+  font: normal normal normal 14px/1 FontAwesome;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  content: "\f054";
+  float: right;
+  width: 16px;
+  height: 16px;
+  line-height: 16px;
+  text-align: center;
+  transform-origin: 50% 50%;
+  transform: rotate(90deg);
+  transition: transform 0.25s linear;
+}
+[data-toggle="collapse"].collapsed:after {
+  transform: rotate(0deg);
+}
+#headingReportChart, #headingReportDetail {
+	border-width: 1px;
+	border-style: solid;
+	border-color: rgba(255,206,86,1);
+}
+.reportpanel {
+	border-style:none !important;
+}
+.form-control-clear, .label-control-clear {
+  right: 35px !important;
+  z-index: 10;
+  pointer-events: auto;
+  cursor: pointer;
+}
+.invoicedetail-header {
+  background: #AFEEEE;
+  font-size: 12px;
+}
+.tool-tip {
+  display: inline-block;
+}
+.tool-tip [disabled] {
+  pointer-events: none;
+}
+.ttcsv_triggers--wrapper button, .ttcsv_triggers--wrapper a {
+   	display: block;
+   	width: auto;
+   	border: 1px solid #73AD21;
+   	background: #ededed;
+   	padding: 5px 10px;
+   	margin: 10px;
+   	text-align: center;
+   	font-weight: bold;
+}
+.ttcsv_triggers--wrapper button svg, .ttcsv_triggers--wrapper a svg {
+	margin-right: 6px;
+	max-height: 20px;
+	vertical-align: top;
+}
+#SearchExpense {
+	min-width: 200px;
+}
+#tblInstantStock tr {
+    cursor: pointer;
+}
+#stock_form #newstockcategory .form-control-feedback {
+	top: 32px !important;
+	right: -26px;
+}
+a:focus:not(:focus-visible),
+.btn:focus:not(:focus-visible),
+.btn:active:focus:not(:focus-visible),
+.panel-title > a:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+input[type="date"].form-control {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 34px;
+  line-height: 20px;
+}
+.input-group .form-control {
+  min-width: 0;
+}
+#header {
+  position: relative !important;
+  z-index: 1050 !important;
+}
+
+/* Ensure .burger-icon sits above .navigation-brand and responds immediately to touch */
+.navigation-header {
+  position: relative !important;
+  z-index: 1060 !important;
+}
+
+.burger-icon {
+  z-index: 1100 !important;
+  touch-action: manipulation !important;
+  -webkit-tap-highlight-color: transparent;
+  width: 44px !important;
+  height: 44px !important;
+  top: 8px !important;
+  padding: 7px;
+  box-sizing: border-box;
+}
+
+.burger-icon > span {
+  width: 30px !important;
+  left: 7px !important;
+  pointer-events: none;
+}
+
+.burger-icon > span:nth-child(1) { top: 10px !important; }
+.burger-icon > span:nth-child(2) { top: 20px !important; }
+.burger-icon > span:nth-child(3) { top: 30px !important; }
+
+/* Force .navbar to obey .open at <= 992px */
+@media (max-width: 992px) {
+  #main-navbar .navbar {
+    display: none !important;
+  }
+  #main-navbar .navbar.open {
+    display: block !important;
+  }
+}
